@@ -1,3 +1,14 @@
+# 📦 This repository is archived — work has moved
+
+> **Fujifilm X half research now lives in
+> [`yiweig/xhalf-research`](https://github.com/yiweig/xhalf-research).**
+>
+> That repository is **not public yet**. Until it is published, this repo is kept
+> read-only for historical reference; the link above will 404 in the meantime.
+> Nothing here is maintained, and no new findings will be added.
+
+---
+
 # 🔴🟡🔴🟡 DISCLAIMER — READ THIS FIRST 🟡🔴🟡🔴
 
 > ## ⚠️ THIS IS VIBE-CODED RESEARCH. THERE IS A REAL RISK OF BRICKING YOUR DEVICE. ⚠️
